@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VEXTRO Media | Premium F&B Growth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              vextro: {
+                yellow: '#ffde59',
+                black: '#000000',
+                gray: '#1a1a1a',
+                lightGray: '#f5f5f5'
+              }
+            },
+            fontFamily: {
+              heading: ['Montserrat', 'sans-serif'],
+              body: ['Questrial', 'sans-serif'],
+              sans: ['Questrial', 'sans-serif'], // Set default sans to body font
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Importing Montserrat (700, 800) and Questrial (Regular 400 - matches Glacial Indifference) */
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Questrial&display=swap');
+      
+      body {
+        font-family: 'Questrial', sans-serif;
+        background-color: #ffffff;
+        color: #000000;
+      }
+      
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      .scroll-smooth {
+        scroll-behavior: smooth;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="antialiased scroll-smooth">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
